@@ -26,7 +26,7 @@ A Structural No-Go Theorem}
 \author{J\'er\^ome Beau\thanks{Independent Researcher, Paris, France.
   \texttt{jerome.beau@cosmochrony.org}, ORCID 0009-0001-7697-7868.}}
 
-\date{2026, Version 2.9}
+\date{2026, Version 2.10}
 
 \begin{document}
 
@@ -297,7 +297,7 @@ A Structural No-Go Theorem}
   \end{remark}
 
   We now fix the entropy that quantifies the compression of $\Pi$.
-  Throughout, $\Omega$ is finite or countable, and a \emph{non-degenerate} measure on $\Omega$ is a probability
+  For the entropic statements, $\Omega$ is finite or countable, and a \emph{non-degenerate} measure on $\Omega$ is a probability
   measure $\mu$ with full support: $\mu(\{\omega\}) > 0$ for every $\omega \in \Omega$.
   Let $\nu = \Pi_*\mu$ be the pushforward distribution on $\mathcal{O}$, $\nu(o) = \mu(\Pi^{-1}(o))$.
   Two entropies are naturally associated with $\Pi$, and they must be distinguished.
@@ -320,6 +320,10 @@ A Structural No-Go Theorem}
   singleton, i.e.\ $\Pi$ is $\mu$-almost everywhere injective, and $S_\Pi(\mu) > 0$ if and only if some fibre
   contains more than one point of positive measure.
   For a non-degenerate $\mu$, the last condition is exactly the non-injectivity of $\Pi$.
+  On an uncountable $\Omega$ no probability measure has full support in this sense, so the entropic statements
+  of this paper have no content there; extending them requires a measurable formulation (for example a
+  conditional entropy relative to a reference measure), which this paper does not supply.
+  The non-injectivity conclusions use no measure and are not affected by this restriction.
   The observable entropy carries no such equivalence --- $H(\nu)$ is positive for any non-constant $\Pi$,
   injective or not --- and the conditional form~\eqref{eq:SPI} is the one for which the co-extensivity
   statements of this paper are exact.
@@ -431,6 +435,7 @@ A Structural No-Go Theorem}
       \;\Longleftrightarrow\;
       S_\Pi > 0.
     \]
+    Here $S_\Pi > 0$ means $S_\Pi(\mu) > 0$ for every (equivalently, some) non-degenerate measure $\mu$.
     Under additional geometric hypotheses on the fibre organisation of $\Pi$
     (principal bundle structure, admissible connection, non-trivial holonomy),
     the redundancy may in turn manifest as a gauge structure.
@@ -441,28 +446,22 @@ A Structural No-Go Theorem}
   Hamiltonian systems~\citep{HenneauxTeitelboim1992} and relational
   approaches to observables~\citep{Rovelli2002}.
 
-  \begin{remark}[Algebraic route to $S_\Pi > 0$ via fibre non-commutativity]
+  \begin{remark}[A proposed algebraic route, not established]
     \label{rem:heisenberg-route}
-    Theorem~\ref{thm:main} derives $S_\Pi > 0$ from the structural conditions
+    Theorem~\ref{thm:main} derives non-injectivity and $S_\Pi > 0$ from the structural conditions
     (surjectivity, informational completeness, non-isomorphism) without
-    specifying a mechanism for the kernel of~$\Pi$.
+    specifying a mechanism for the fibres of~$\Pi$.
     In frameworks where the admissibility structure of the fibre carries a
     Heisenberg-type algebra --- specifically where the fibre generators satisfy
-    $[X, Y] = Z \neq 0$ --- a complementary algebraic derivation is available.
-    Any projection $\Pi$ with trivial kernel would require the simultaneous
-    diagonalisation of $X$ and $Y$, which the non-zero commutator structurally
-    forbids; hence $\ker\Pi \neq \{0\}$ and $S_\Pi > 0$ follow directly from
-    the algebraic structure of the fibre, independently of the non-isomorphism
-    condition (E3).
-    The two derivations are complementary: Theorem~\ref{thm:main} is
-    framework-independent and answers \emph{what} is structurally forced;
-    the algebraic route is mechanism-specific and answers \emph{why} it is
-    forced in frameworks whose fibre carries non-commutative structure.
-    In such frameworks, structural fluctuations --- the irreducible projective
-    residue guaranteed by $\ker\Pi \neq \{0\}$ --- are not contingent
-    modelling choices but necessary consequences of fibre non-commutativity,
-    providing an independent source for the same conclusion that
-    Theorem~\ref{thm:main} reaches by abstract necessity.
+    $[X, Y] = Z \neq 0$ --- it has been suggested that non-injectivity could be traced to this
+    non-commutativity, independently of condition (E3).
+    No such derivation is established.
+    A non-zero commutator does not by itself prevent a projection from being injective: the identity map of a
+    space carrying non-commuting operators is injective.
+    The companion Foundation paper obtains a non-trivial fibre, and $\ker\Pi_n \neq \{0\}$ for a linear
+    realisation map, from its axiom A2, and states that no commutator argument is needed~\citep{Beau2026m}.
+    The present paper therefore derives non-injectivity only from the conditions of Theorem~\ref{thm:main};
+    whether fibre non-commutativity supplies an independent mechanism is open.
   \end{remark}
 
   \begin{corollary}[Recursive non-injectivity]
@@ -470,26 +469,30 @@ A Structural No-Go Theorem}
     Let $\Omega_0 \xrightarrow{\Pi_1} \Omega_1 \xrightarrow{\Pi_2} \Omega_2$ be a tower
     of surjective projections in which, at each step $i \in \{1,2\}$, the observables of
     $\Omega_i$ are defined by $\Pi_i$ and $\Omega_i \not\cong \Omega_{i-1}$.
-    Then each $\Pi_i$ is non-injective, $S_{\Pi_i} > 0$ on non-degenerate measures, and for any non-degenerate
-    $\mu$ on $\Omega_0$ the composed projection $\Pi_2 \circ \Pi_1 : \Omega_0 \to \Omega_2$ is non-injective
-    with the exact additivity
+    Then each $\Pi_i$ is non-injective, $S_{\Pi_i} > 0$ on non-degenerate measures, and the composed projection
+    $\Pi_2 \circ \Pi_1 : \Omega_0 \to \Omega_2$ is non-injective.
+    For any non-degenerate $\mu$ on $\Omega_0$ the projection entropies satisfy the exact additivity
     \[
-      S_{\Pi_2 \circ \Pi_1}(\mu) \;=\; S_{\Pi_1}(\mu) + S_{\Pi_2}\!\left((\Pi_1)_*\mu\right)
-      \;>\; S_{\Pi_1}(\mu).
+      S_{\Pi_2 \circ \Pi_1}(\mu) \;=\; S_{\Pi_1}(\mu) + S_{\Pi_2}\!\left((\Pi_1)_*\mu\right),
+      \qquad S_{\Pi_2}\!\left((\Pi_1)_*\mu\right) > 0,
     \]
+    in $[0, \infty]$; hence $S_{\Pi_2 \circ \Pi_1}(\mu) > S_{\Pi_1}(\mu)$ whenever $S_{\Pi_1}(\mu)$ is finite.
     The result extends to towers of arbitrary finite depth: the total compression is the sum of the per-stratum
     compressions.
   \end{corollary}
 
   \begin{proof}
     Non-injectivity of each $\Pi_i$ follows from Theorem~\ref{thm:main} applied at each
-    level independently.
+    level independently; condition (E1) is not listed because the proof of Theorem~\ref{thm:main} uses only
+    surjectivity, Definition~\ref{def:defined-by-Pi} and (E3).
     Non-injectivity of the composition is immediate: if $\Pi_1(\omega) = \Pi_1(\omega')$
     for $\omega \neq \omega'$, then $\Pi_2(\Pi_1(\omega)) = \Pi_2(\Pi_1(\omega'))$.
     The entropy identity is the telescoping of Eq.~\eqref{eq:SPI}:
     $H(\mu) - H((\Pi_2 \circ \Pi_1)_*\mu)
     = \left[H(\mu) - H((\Pi_1)_*\mu)\right] + \left[H((\Pi_1)_*\mu) - H((\Pi_2)_*(\Pi_1)_*\mu)\right]$,
     and each bracket is the projection entropy of the corresponding stratum.
+    Without the finite-entropy condition, the same identity is the chain rule for conditional entropy,
+    $H(X \mid Z) = H(X \mid Y) + H(Y \mid Z)$ for $Y = \Pi_1(X)$ and $Z = \Pi_2(Y)$, which holds in $[0, \infty]$.
     Surjectivity of $\Pi_1$ and full support of $\mu$ make $(\Pi_1)_*\mu$ non-degenerate on $\Omega_1$, so the
     second bracket is strictly positive by Theorem~\ref{thm:main} applied at the second stratum.
   \end{proof}
@@ -532,7 +535,8 @@ A Structural No-Go Theorem}
   (see Section~\ref{sec:scope}), the intermediate
   hypothesis is explicitly realised: the fundamental projection $\Pi$ defines a principal
   bundle with fibre $S^3$, yielding $G_\Pi \supseteq \mathrm{SU}(2) \times \mathrm{U}(1)$,
-  and Bell-type correlations arise as the observable signature of $S_\Pi > 0$~\citep{Beau2026b}.
+  and Bell-type correlations arise as the observable signature of the non-injectivity of $\Pi$~\citep{Beau2026b},
+  an analysis that uses the observable entropy $H(\nu)$ rather than the projection entropy $S_\Pi$.
   The further identification of the specific structure group is a framework-internal
   chain of results within that programme, and lies outside the scope of the present
   paper; which group $G_\Pi$ organises the fibre redundancy is a model-dependent
@@ -581,8 +585,9 @@ A Structural No-Go Theorem}
 
   \subsection*{What the theorem says about confinement}
 
-    Suppose $\Pi_2$ in~\eqref{eq:tower} is surjective onto an observable level that consists of
-    colour-neutral composites defined by $\Pi_2$ and is not isomorphic to the level of coloured sectors.
+    Suppose $\Pi_2$ in~\eqref{eq:tower} is surjective onto an observable level of colour-neutral composites
+    whose observables are defined by $\Pi_2$ (Definition~\ref{def:defined-by-Pi}) and which is not isomorphic to
+    the level of coloured sectors.
     Theorem~\ref{thm:main} then forces $\Pi_2$ to be non-injective: some distinct configurations of the
     coloured sectors map to the same colour-neutral observable, and $S_{\Pi_2}(\mu) > 0$ for every
     non-degenerate measure $\mu$.
@@ -601,8 +606,8 @@ A Structural No-Go Theorem}
       The present argument does not reproduce QCD confinement (string tension, running coupling,
       asymptotic freedom).
       It establishes a weaker statement: any framework in which colour-neutral composites arise as
-      genuinely emergent from coloured sectors --- in the sense of Definitions~\ref{def:defined-by-Pi}
-      and~\ref{def:non-trivial} --- must have a non-injective colour projection $\Pi_2$, and for a
+      genuinely emergent from coloured sectors through a surjective colour projection $\Pi_2$ --- in the sense
+      of Definitions~\ref{def:defined-by-Pi} and~\ref{def:non-trivial} --- must have $\Pi_2$ non-injective, and for a
       non-degenerate measure $\mu$ the entropy $S_{\Pi_2}(\mu) > 0$ measures the configuration information
       that the colour-neutral level does not resolve.
       Why the observable level is colour-neutral is not addressed; that question, like the question of
@@ -671,12 +676,15 @@ A Structural No-Go Theorem}
 
   Note, however, that the semi-classical limit of LQG ---
   the projection $\Pi_\mathrm{sc} : \mathcal{H}_\mathrm{LQG} \to g_{\mu\nu}$
-  that recovers classical general relativity --- is itself a non-injective map
-  within the class of Definition~\ref{def:defined-by-Pi}, with
+  that recovers classical general relativity --- is a natural candidate for the class of
+  Definition~\ref{def:defined-by-Pi}, with
   $\Omega = \mathcal{H}_\mathrm{LQG}$ and $\mathcal{O} = \{g_{\mu\nu}\}$.
-  Theorem~\ref{thm:main} applies to this projection: general relativity is
-  genuinely emergent from LQG, and its projection is necessarily non-injective.
-  The two claims --- LQG is not emergent as a fundamental theory, GR is
+  If it is surjective onto its target and satisfies Definitions~\ref{def:defined-by-Pi}
+  and~\ref{def:non-trivial}, which this paper does not verify, Theorem~\ref{thm:main} makes it
+  non-injective, and general relativity is then genuinely emergent from LQG in the present sense.
+  Because $\mathcal{H}_\mathrm{LQG}$ is not countable, the entropic clause of the theorem does not apply to it
+  without the measurable extension noted in Section~\ref{sec:framework}.
+  The two claims --- LQG is not emergent as a fundamental theory, GR may be
   emergent from LQG --- are consistent.
 
   \begin{remark}[Multi-valued maps lie outside the scope]
@@ -794,7 +802,7 @@ A Structural No-Go Theorem}
 
   \begin{corollary}[Strict information loss]
     \label{cor:info}
-    In any effectively non-trivial emergent framework, every non-degenerate distribution $p$ on $\Omega$
+    Under the hypotheses of Theorem~\ref{thm:main}, every non-degenerate distribution $p$ on $\Omega$
     satisfies
     \[
       S_\Pi(p) \;>\; 0 .
@@ -814,10 +822,12 @@ A Structural No-Go Theorem}
   The informational reading also connects to the renormalisation group.
   The Wilsonian RG projection $\Pi_\Lambda$ is non-injective by construction~\citep{Wilson1975}:
   the same low-energy observable corresponds to infinitely many UV completions.
-  Corollary~\ref{cor:info} says that any such effective field theory has
-  $S_{\Pi_\Lambda} > 0$: the loss of UV information is
+  Where $\Pi_\Lambda$ satisfies the hypotheses of Theorem~\ref{thm:main}, Corollary~\ref{cor:info} makes the
+  loss of UV information strictly positive on non-degenerate measures: it is
   not a limitation to be overcome but a structural property of the emergent
   description itself.
+  For a continuum $\Omega_\mathrm{UV}$ this requires the measurable extension noted in
+  Section~\ref{sec:framework}, which is not supplied here.
 
   This interpretation aligns with the information-theoretic view of
   statistical mechanics and inference, where macroscopic descriptions
@@ -934,8 +944,9 @@ A Structural No-Go Theorem}
   The connection to information theory is direct.
   Formally, the projection entropy $S_\Pi(\mu)$ is the conditional entropy of the configuration given the
   observable; what makes it structural rather than epistemic is its origin.
-  It is fixed by the fibre structure of $\Pi$ and bounded away from zero by Theorem~\ref{thm:main} for every
-  non-degenerate $\mu$: it does not express an observer's limited resources, and no refinement available at the
+  It is fixed by the fibre structure of $\Pi$ and is strictly positive for every non-degenerate $\mu$ by
+  Theorem~\ref{thm:main}, a pointwise statement that implies no uniform lower bound over non-degenerate
+  measures: it does not express an observer's limited resources, and no refinement available at the
   effective level can reduce it, because by Definition~\ref{def:defined-by-Pi} the effective level has none.
   Theorem~\ref{thm:main} establishes that this compression is not optional: in
   any genuine emergent framework, $S_\Pi > 0$ is a structural necessity, not a
@@ -1127,6 +1138,7 @@ A Structural No-Go Theorem}
     S_\Pi > 0 .
     \label{eq:equivalence}
   \end{equation}
+  where, as in Corollary~\ref{cor:co-ext}, $S_\Pi > 0$ is read on non-degenerate measures.
   The converse requires the effective level to be taken as a genuine quotient description: $\mathcal{O}$ must
   carry no microstate-resolving structure beyond $\Pi$ (Definition~\ref{def:defined-by-Pi}), and it must not be
   structurally isomorphic to $\Omega$ (condition~E3).
@@ -1188,8 +1200,9 @@ A Structural No-Go Theorem}
   gravitational and cosmological realisations use continuum and dynamical entropies.
   Whether they coincide in appropriate discrete-to-continuum or micro-to-macro limits is an open problem, not a
   claim of this paper.
-  What the theorem contributes is the structural guarantee that every such realisation must be strictly
-  positive: genuine emergence cannot be information-preserving at any level.
+  What the theorem contributes is the strict positivity of the combinatorial $S_\Pi$ under its hypotheses; it
+  implies nothing about the sign of the sibling functionals, whose relation to $S_\Pi$ is the open problem just
+  stated.
 
   \subsection*{Interpretive outlook}
 

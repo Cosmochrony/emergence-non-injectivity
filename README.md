@@ -12,7 +12,7 @@ An injective projection would preserve every distinction and yield only a struct
 $\mathcal{O} \cong \Omega$, not genuine emergence.
 
 Under the paper's hypotheses, genuine emergence therefore entails descriptive redundancy and strictly positive
-projection entropy, $S_\Pi > 0$.
+projection entropy, $S_\Pi(\mu) > 0$ for every non-degenerate measure $\mu$.
 The argument assumes no metric, Hilbert space, Lagrangian, or dynamics.
 
 ## Notation boundary
@@ -63,4 +63,4 @@ analytical assistants. All claims, interpretations, and final formulations remai
 
 ## Current version
 
-Version 2.9. States the colour reading of Section 6 as a conditional template: the sum-zero arithmetic of conjugate pairs and triples is not identified with colour, leptons, quarks or a spin-1/2 module, and the tower's premises are open. Corrects the direction of the confinement implication: colour-neutral observables emerging from coloured degrees of freedom force a non-injective colour projection, which takes colour neutrality as a premise and does not explain why free colour is unobserved.
+Version 2.10. Corrections to the measure-theoretic statements; Theorems 3 and 7 and their proofs are unchanged. Strict positivity of the projection entropy is pointwise in the non-degenerate measure, not a uniform bound; the entropic clauses are restricted to finite or countable configuration spaces, so the renormalisation-group and loop-quantum-gravity applications are stated conditionally; Corollary 6 states the finite-entropy condition for its strict inequality and why condition (E1) is not needed; the proposed algebraic route from fibre non-commutativity is marked as not established; the positivity guarantee is restricted to the combinatorial projection entropy and not extended to its sibling functionals. The Bell sentence of Section 5 now distinguishes the observable entropy $H(\nu)$ of the image measure, which the Bell analysis uses, from the projection entropy $S_\Pi$; the status of the Bell claim itself is unchanged.
