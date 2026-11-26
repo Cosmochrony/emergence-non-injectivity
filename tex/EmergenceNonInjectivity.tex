@@ -26,7 +26,7 @@ A Structural No-Go Theorem}
 \author{J\'er\^ome Beau\thanks{Independent Researcher, Paris, France.
   \texttt{jerome.beau@cosmochrony.org}, ORCID 0009-0001-7697-7868.}}
 
-\date{2026, Version 2.10}
+\date{2026, Version 2.11}
 
 \begin{document}
 
@@ -43,7 +43,8 @@ A Structural No-Go Theorem}
     genuinely emergent projection can be information-preserving, and its projection entropy is strictly
     positive, $S_\Pi > 0$.
     From this we derive, as further results: (i) descriptive redundancy, non-injectivity, and $S_\Pi > 0$ are
-    co-extensive, and any non-trivial gauge structure requires them; (ii) the compression is recursive and
+    co-extensive, and, by an elementary argument, any non-trivial gauge structure arising from $\Pi$, in a
+    minimal sense that we define, requires them; (ii) the compression is recursive and
     exactly additive across a tower of emergent levels; (iii) wherever colour-neutral observables are genuinely
     emergent from coloured degrees of freedom, the colour projection is non-injective; this constrains any such
     emergence structurally, but takes the colour neutrality of the observables as a premise and does not explain
@@ -105,10 +106,17 @@ A Structural No-Go Theorem}
   Its content is exactly the strictness that the data-processing inequality leaves open: genuine distinctness of
   the effective level converts $S_\Pi \geq 0$ into $S_\Pi > 0$.
 
-  Three consequences give the result its physical reach.
-  First, gauge structure is implicated directly: any non-trivial gauge symmetry emerging from $\Pi$ forces
-  non-injectivity, so descriptive redundancy, non-injectivity of $\Pi$, and $S_\Pi > 0$ are co-extensive
-  (Proposition~\ref{prop:gauge}, Corollary~\ref{cor:co-ext}).
+  Three further statements give the result its physical reach.
+  First, by an elementary observation independent of the theorem, any non-trivial gauge structure arising
+  from $\Pi$, in the minimal sense of Definition~\ref{def:gauge-from-Pi}, forces non-injectivity
+  (Proposition~\ref{prop:gauge}); under the hypotheses of the theorem, descriptive redundancy,
+  non-injectivity of $\Pi$, and $S_\Pi > 0$ are co-extensive (Corollary~\ref{cor:co-ext}).
+  In the minimal sense, for a given $\Pi$, a non-trivial gauge structure exists if and only if the group
+  $\mathcal{G}_\Pi$ of projection-preserving automorphisms is non-trivial; the converse therefore holds for a
+  non-injective $\Pi$ exactly when $\mathcal{G}_\Pi \neq \{e\}$, which depends on the automorphisms that
+  $\Omega$ is taken to have.
+  In the physical sense, the converse is not claimed: non-injectivity does not by itself supply a Lie
+  structure group, a bundle, a connection, or gauge dynamics (Remark~\ref{rem:converse}).
   Second, the compression is recursive: applied to a tower of genuinely distinct effective levels, the theorem
   forces one independent non-injective projection per stratum, with projection entropies adding exactly across
   levels (Corollary~\ref{cor:recursive}).
@@ -133,7 +141,8 @@ A Structural No-Go Theorem}
   Here genuine novelty, i.e.\ non-isomorphism of the two levels, is \emph{equivalent} to a structural property
   of $\Pi$ itself.
   Within one pre-geometric projective programme this non-injectivity has further been identified as the
-  structural origin of Bell-inequality violations~\citep{Beau2026b}, of gauge symmetry, and of black-hole
+  structural origin of Bell-inequality violations~\citep{Beau2026b}, of the fibre redundancy that receives a
+  gauge reading once a structure group and a connection are supplied~\citep{Beau2026q6a}, and of black-hole
   entropy; the relation of the present, framework-independent result to that programme is discussed in
   Sections~\ref{sec:scope} and~\ref{sec:objections}.
 
@@ -387,32 +396,116 @@ A Structural No-Go Theorem}
   \section{Gauge Structure and Co-extensivity}
   \label{sec:gauge}
 
+  Two senses of ``gauge structure'' are kept apart in this section.
+  The \emph{minimal} sense is that of Definition~\ref{def:gauge-from-Pi}, which is the one the proof of
+  Proposition~\ref{prop:gauge} uses; unqualified, ``gauge structure arising from $\Pi$'' refers to it.
+  The \emph{physical} sense, used in Remark~\ref{rem:converse}, requires further structure, which contains
+  the minimal datum only under the conditions stated there.
+
+  \begin{definition}[Gauge structure arising from $\Pi$]
+    \label{def:gauge-from-Pi}
+    Let $\mathrm{Aut}(\Omega)$ be the automorphism group of $\Omega$ in the category in which $\Omega$ is
+    given: all bijections of $\Omega$ if $\Omega$ is a bare set, and the bijections that preserve its
+    topological, metric, algebraic or dynamical structure if it carries such structure.
+    Let
+    \[
+      \mathcal{G}_\Pi := \{\, g \in \mathrm{Aut}(\Omega) : \Pi \circ g = \Pi \,\}
+    \]
+    be the group of projection-preserving automorphisms.
+    A \emph{(minimal) gauge structure arising from $\Pi$} consists of a group $G_\Pi$ together with an
+    injective homomorphism $G_\Pi \to \mathcal{G}_\Pi$, that is, an effective action of $G_\Pi$ on $\Omega$ by
+    automorphisms that map each fibre $\Pi^{-1}(o)$ to itself.
+    It is \emph{non-trivial} if $G_\Pi \neq \{e\}$.
+  \end{definition}
+
+  Under Definition~\ref{def:defined-by-Pi} every observable is a function of $\Pi$, so every element of
+  $\mathcal{G}_\Pi$ leaves every observable unchanged.
+  Definition~\ref{def:gauge-from-Pi} states a necessary datum, not a sufficient one.
+  It does not ask for a Lie group, a bundle, a representation, a connection, or dynamics.
+  A gauge structure in the \emph{physical} sense requires these: a non-trivial Lie structure group, a
+  principal bundle of which $\Pi$ is either itself the bundle or an associated bundle, a representation on
+  the fibres, a connection and, for a gauge theory, dynamics for that connection
+  (Remark~\ref{rem:converse}).
+  Its structure group is not $\mathcal{G}_\Pi$, and it supplies the datum of
+  Definition~\ref{def:gauge-from-Pi} only under the conditions stated in Remark~\ref{rem:converse}.
+  In a principal $G_\Pi$-bundle $\Pi : \Omega \to \mathcal{O}$ whose right action is by automorphisms of
+  $\Omega$, that action is free, hence effective, and supplies the datum of
+  Definition~\ref{def:gauge-from-Pi}; the proposition below therefore applies to such richer structures as
+  well.
+  Whether $\mathcal{G}_\Pi$ is non-trivial for a non-injective $\Pi$ depends on the category that fixes
+  $\mathrm{Aut}(\Omega)$: it is non-trivial exactly when $\mathrm{Aut}(\Omega)$ contains a non-identity
+  automorphism preserving every fibre.
+  If $\Omega$ is a bare set, $\mathrm{Aut}(\Omega)$ is the full permutation group, and the transposition of
+  two points of one fibre fixing all other points is such an automorphism; in that category non-injectivity
+  is also sufficient for a non-trivial minimal gauge structure.
+  When automorphisms must preserve further structure, $\mathcal{G}_\Pi$ can be trivial for a non-injective
+  $\Pi$: if $\Omega$ is a finite totally ordered set, its only order automorphism is the identity, whatever
+  the fibres of $\Pi$.
+
   \begin{proposition}[Gauge requires non-injectivity]
     \label{prop:gauge}
-    In any framework where observables are defined by $\Pi$
-    (Definition~\ref{def:defined-by-Pi}), any non-trivial gauge structure
-    in $\mathcal{O}$ requires $\Pi$ to be non-injective, and hence $S_\Pi > 0$.
+    Let $\Pi : \Omega \to \mathcal{O}$ be surjective.
+    If $\Pi$ is injective, every gauge structure arising from $\Pi$
+    (Definition~\ref{def:gauge-from-Pi}) is trivial.
+    Hence any non-trivial gauge structure arising from $\Pi$ requires $\Pi$ to be non-injective, and then
+    $S_\Pi(\mu) > 0$ for every non-degenerate measure $\mu$.
   \end{proposition}
 
   \begin{proof}
     If $\Pi$ were injective, every fibre $\Pi^{-1}(o)$ would be a singleton.
-    A gauge structure arising from $\Pi$ requires a non-trivial action of a structure group $G_\Pi$ on the
-    fibres; on singleton fibres only the trivial group acts effectively, so $G_\Pi = \{e\}$ and no non-trivial
-    gauge structure can arise from $\Pi$ alone.
-    Any non-trivial gauge field would then require an independent postulate at
-    the level of $\mathcal{O}$, violating Definition~\ref{def:defined-by-Pi}.
+    An automorphism $g$ with $\Pi \circ g = \Pi$ maps each fibre to itself, so on singleton fibres it is the
+    identity: $\mathcal{G}_\Pi = \{e\}$.
+    An injective homomorphism $G_\Pi \to \{e\}$ forces $G_\Pi = \{e\}$, so no non-trivial gauge structure
+    can arise from $\Pi$.
     Non-injectivity, hence $S_\Pi(\mu) > 0$ for every non-degenerate $\mu$, follows.
   \end{proof}
 
+  Proposition~\ref{prop:gauge} is immediate from Definition~\ref{def:gauge-from-Pi} and holds for every
+  choice of the category that fixes $\mathrm{Aut}(\Omega)$: it uses neither
+  Definition~\ref{def:defined-by-Pi} nor Theorem~\ref{thm:main}.
+  Its link to emergence is that Theorem~\ref{thm:main} forces the non-injectivity that the proposition
+  requires.
+
+  \paragraph{Scope of Proposition~\ref{prop:gauge}.}
+    The proposition concerns gauge structure as a redundancy of the effective description relative to $\Pi$.
+    Two other cases lie outside it.
+    A gauge field postulated directly on $\mathcal{O}$, not induced by $\Pi$, does not arise from $\Pi$.
+    It is excluded by Definition~\ref{def:defined-by-Pi} under the transport-of-structure reading, on which
+    all structure on $\mathcal{O}$ is induced from $\Omega$ by $\Pi$; this is the reading used in the proof
+    of Lemma~\ref{lem:pivot}.
+    Theorem~\ref{thm:main} does not depend on this choice: condition~(E3) compares only the structures
+    induced by $\Pi$, and a bijective $\Pi$ transports those under either reading.
+    A gauge field postulated on $\mathcal{O}$ is not excluded under the weaker reading, on which $\mathcal{O}$ only adds no microstate-resolving
+    power.
+    A redundancy internal to $\Omega$ itself, carried over unchanged by an injective $\Pi$, is a redundancy of
+    the fundamental description, not of $\Pi$, and is not addressed either.
+
   \begin{remark}[On the converse]
     \label{rem:converse}
-    The converse of Proposition~\ref{prop:gauge} does not hold in general:
-    non-injectivity does not automatically produce gauge structure.
-    For the redundancy encoded in non-trivial fibres to organise into a gauge
-    symmetry, additional geometric hypotheses are required: the fibres
-    $\Pi^{-1}(o)$ must form a principal bundle over $\mathcal{O}$ with a
-    non-trivial structure group $G_\Pi$ admitting a connection.
-    This is a result supplementary to Theorem~\ref{thm:main}, not a consequence
+    In the minimal sense of Definition~\ref{def:gauge-from-Pi}, for a given $\Pi$, a non-trivial gauge
+    structure arising from $\Pi$ exists if and only if $\mathcal{G}_\Pi \neq \{e\}$ (take
+    $G_\Pi = \mathcal{G}_\Pi$ with the inclusion).
+    The converse of Proposition~\ref{prop:gauge} therefore holds for a non-injective $\Pi$ exactly when
+    $\mathcal{G}_\Pi \neq \{e\}$: always when $\Omega$ is a bare set, by a transposition within a fibre, and
+    not in general when $\mathrm{Aut}(\Omega)$ must preserve further structure.
+    In the physical sense it does not hold in general: non-injectivity does not automatically produce a gauge
+    symmetry.
+    For the redundancy encoded in non-trivial fibres to organise into a gauge symmetry in that sense,
+    additional geometric hypotheses are required: a principal bundle $P \to \mathcal{O}$ with a non-trivial
+    Lie structure group $G$, such that either $\Pi : \Omega \to \mathcal{O}$ is $P$ itself or it is a bundle
+    associated with $P$; a connection on $P$; and, for a gauge theory, dynamics for that connection.
+    The structure group $G$ is not the group $\mathcal{G}_\Pi$, and it need not be a group $G_\Pi$ of
+    Definition~\ref{def:gauge-from-Pi}.
+    In the principal case, the right action of $G$ supplies such a $G_\Pi$ when it is by automorphisms of
+    $\Omega$.
+    In the associated case, $G$ acts on the typical fibre and, in general, not globally on $\Omega$; a
+    vertical automorphism of $P$ contributes to $\mathcal{G}_\Pi$ only if, through the identification of
+    $\Omega$ with the associated bundle, it induces an automorphism of $\Omega$ in the category of
+    Definition~\ref{def:gauge-from-Pi}.
+    The associated form is the one in which the programme's gauge analysis supplies the structure group,
+    its representation and the connection, as hypotheses and not as derived data~\citep{Beau2026q6a}; it
+    does not derive dynamics for the connection.
+    These are hypotheses supplementary to Theorem~\ref{thm:main}, not consequences
     of it.
   \end{remark}
 
@@ -427,9 +520,10 @@ A Structural No-Go Theorem}
       \;\Longleftrightarrow\;
       S_\Pi > 0,
     \]
-    and any non-trivial gauge structure requires these properties:
+    and any non-trivial gauge structure arising from $\Pi$ (Definition~\ref{def:gauge-from-Pi}) requires
+    these properties:
     \[
-      \text{non-trivial gauge}
+      \text{non-trivial gauge arising from } \Pi
       \;\Longrightarrow\;
       \Pi \text{ non-injective}
       \;\Longleftrightarrow\;
@@ -437,8 +531,12 @@ A Structural No-Go Theorem}
     \]
     Here $S_\Pi > 0$ means $S_\Pi(\mu) > 0$ for every (equivalently, some) non-degenerate measure $\mu$.
     Under additional geometric hypotheses on the fibre organisation of $\Pi$
-    (principal bundle structure, admissible connection, non-trivial holonomy),
-    the redundancy may in turn manifest as a gauge structure.
+    (a principal bundle with a non-trivial Lie structure group, of which $\Pi$ is either itself the bundle or
+    an associated bundle, and an admissible connection), the redundancy may in turn manifest as a gauge
+    structure in the physical sense of Remark~\ref{rem:converse}, which is richer than
+    Definition~\ref{def:gauge-from-Pi}.
+    The holonomy of that connection may be trivial: holonomy is a property of the connection, not a
+    condition for gauge symmetry.
   \end{corollary}
 
   This perspective is consistent with the standard interpretation of gauge
@@ -525,21 +623,38 @@ A Structural No-Go Theorem}
 
   \textbf{Intermediate level.}
   If the non-trivial fibres of $\Pi$ are organised geometrically --- forming a
-  principal $G_\Pi$-bundle with admissible connection --- then the projective
-  redundancy can support a gauge structure with holonomy group $G_\Pi$.
-  This is an additional geometric hypothesis, not a consequence of
+  principal $G$-bundle with admissible connection --- then the projective
+  redundancy can support a gauge structure with structure group $G$.
+  Three groups must then be kept apart.
+  The structure group $G$ belongs to the bundle.
+  The group $\mathcal{G}_\Pi$ of projection-preserving automorphisms (Definition~\ref{def:gauge-from-Pi})
+  belongs to the projection; it contains the right action of $G$ when that action is by automorphisms
+  of $\Omega$, and it need not be a finite-dimensional Lie group.
+  The holonomy group, defined up to conjugation, is a subgroup of $G$ determined by the connection
+  through its parallel transports, not by $\Pi$: the same bundle and projection in general admit connections with
+  different holonomy, and a flat connection on a simply connected base has trivial holonomy whatever
+  $G$ is.
+  These are additional geometric hypotheses, not consequences of
   Theorem~\ref{thm:main} alone.
 
-  \textbf{Concrete realisation.}
+  \textbf{Proposed realisation.}
   In the pre-geometric projective programme mentioned in the introduction
-  (see Section~\ref{sec:scope}), the intermediate
-  hypothesis is explicitly realised: the fundamental projection $\Pi$ defines a principal
-  bundle with fibre $S^3$, yielding $G_\Pi \supseteq \mathrm{SU}(2) \times \mathrm{U}(1)$,
-  and Bell-type correlations arise as the observable signature of the non-injectivity of $\Pi$~\citep{Beau2026b},
+  (see Section~\ref{sec:scope}), the intermediate hypothesis is proposed, not derived: the fibres of the
+  fundamental projection $\Pi$ are modelled on the three-sphere $S^3$.
+  A fibre diffeomorphic to $S^3$ does not by itself determine a structure group.
+  A principal-bundle structure requires in addition a free and transitive action of a Lie group on each
+  fibre, that is, a torsor structure; if one is supplied, the group is diffeomorphic to $S^3$ and hence
+  isomorphic to $\mathrm{SU}(2)$, and the bundle still needs a connection.
+  The group $\mathrm{U}(2) = (\mathrm{SU}(2) \times \mathrm{U}(1))/\mathbb{Z}_2$ acts on $S^3 \subset
+  \mathbb{C}^2$ transitively but not freely, with stabiliser $\mathrm{U}(1)$, so $S^3 \cong
+  \mathrm{U}(2)/\mathrm{U}(1)$ is a homogeneous space of it and not a principal fibre.
+  A gauge reading with $\mathrm{SU}(2) \times \mathrm{U}(1)$ is therefore a further supplied construction,
+  not a consequence of the topology of the fibre; in the programme's gauge analysis the structure group, its
+  representation and the connection are supplied, not derived~\citep{Beau2026q6a}.
+  In the same programme, Bell-type correlations arise as the observable signature of the non-injectivity of $\Pi$~\citep{Beau2026b},
   an analysis that uses the observable entropy $H(\nu)$ rather than the projection entropy $S_\Pi$.
-  The further identification of the specific structure group is a framework-internal
-  chain of results within that programme, and lies outside the scope of the present
-  paper; which group $G_\Pi$ organises the fibre redundancy is a model-dependent
+  Any further identification of a specific structure group within that programme is framework-internal and
+  conditional, and lies outside the scope of the present paper; which group $G$ organises the fibre redundancy is a model-dependent
   question that Theorem~\ref{thm:main} deliberately leaves open.
 
   \section{Towers of Emergence and Colour Neutrality}
@@ -554,7 +669,7 @@ A Structural No-Go Theorem}
 
   \subsection*{A schematic tower}
 
-    The pre-geometric projective programme whose concrete realisation is described in
+    The pre-geometric projective programme whose proposed realisation is outlined in
     Section~\ref{sec:levels} works with conjugate pairs
     $\{c, q-c\} \subset (\mathbb{Z}/q\mathbb{Z})^*$ and with sum-zero triples $\{c_1, c_2, c_3\}$ of
     pairwise non-conjugate sectors.
@@ -611,7 +726,7 @@ A Structural No-Go Theorem}
       non-degenerate measure $\mu$ the entropy $S_{\Pi_2}(\mu) > 0$ measures the configuration information
       that the colour-neutral level does not resolve.
       Why the observable level is colour-neutral is not addressed; that question, like the question of
-      which specific group $G_\Pi$ organises the fibre redundancy (Remark~\ref{rem:converse}), is
+      which specific group $G$ organises the fibre redundancy (Remark~\ref{rem:converse}), is
       supplementary.
     \end{remark}
 
@@ -952,14 +1067,23 @@ A Structural No-Go Theorem}
   any genuine emergent framework, $S_\Pi > 0$ is a structural necessity, not a
   contingent feature.
 
-  The result also clarifies the status of gauge symmetry.
+  The result also clarifies the status of gauge symmetry, within stated limits.
   Gauge invariance has long been understood as a redundancy of description.
-  Proposition~\ref{prop:gauge} and Remark~\ref{rem:converse} make this precise
-  in the projective setting: redundancy is equivalent to non-injectivity, which
-  is itself forced by the structure of genuine emergence.
-  Gauge symmetry is therefore not a fundamental feature of nature but a
-  necessary organisational consequence of any emergent description that is rich
-  enough to carry a principal bundle structure.
+  Proposition~\ref{prop:gauge} makes one direction of this precise in the projective setting, by an
+  elementary argument: a non-trivial
+  gauge structure arising from $\Pi$ (Definition~\ref{def:gauge-from-Pi}) requires non-injectivity, which
+  genuine emergence forces (Theorem~\ref{thm:main}), and descriptive redundancy is co-extensive with
+  non-injectivity (Corollary~\ref{cor:co-ext}).
+  In the minimal sense, the other direction holds for a non-injective $\Pi$ exactly when $\mathcal{G}_\Pi$ is
+  non-trivial, that is,
+  when $\mathrm{Aut}(\Omega)$ contains a non-identity automorphism preserving every fibre, as it always does
+  for a non-injective $\Pi$ on a bare set.
+  In the physical sense it is not established: a gauge structure in that sense also needs a Lie structure
+  group, a principal bundle of which $\Pi$ is the bundle or an associated bundle, a connection and its
+  dynamics, which are supplied rather than derived (Remark~\ref{rem:converse}).
+  \emph{Interpretation, not a result:} on this reading gauge symmetry is not a fundamental feature of nature
+  but the organised form that emergent redundancy takes when that additional structure is present.
+  The theorem is compatible with this reading; it does not imply it.
 
   \textbf{Projective incompleteness of standard physics.}
   The frameworks $\Lambda$CDM and the Standard Model describe the structure of
